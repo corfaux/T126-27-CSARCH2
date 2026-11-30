@@ -3,6 +3,7 @@
 4-way block set associative cache, LRU vs MRU.
 
 **Live site:** https://corfaux.github.io/T126-27-CSARCH2/?fbclid=IwY2xjawV2gVFleHRuA2FlbQIxMQBwZG9mA3NydGMGYXBwX2lkATAAAR_RguZ6oTPkJSN_ZcABRICDslZizbI1yFvgLapfJrLLKyh6CteeWIIv9PrOQA_aem_SxkpbWS8o4MBnyhqNOSkCA
+
 **Video link:** https://youtu.be/sX6THqjH05Y
 
 ## Specifications
