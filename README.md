@@ -34,6 +34,3 @@ Miss time: non-load-through = Tc + B*Tm + Tc; load-through = Tc + Tm. Hit = Tc.
    python main.py
 
 Static site: `flet publish main.py`
-
-## Analysis
-TODO: copy/link the LRU vs MRU analysis from `m2_stats_and_analysis.md`.
