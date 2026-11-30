@@ -25,7 +25,7 @@ Miss time: non-load-through = Tc + B*Tm + Tc; load-through = Tc + Tm. Hit = Tc.
 - `stats_analysis.py` - test sequences, the seven statistics, text log, log export
 - `main.py` - Flet GUI (shows the engine's trace; contains no cache logic)
 - `logs/` - exported traces for tests A/B/C, LRU/MRU, both read policies, n = 4/16/64
-- `m2_stats_and_analysis.md` - analysis of the three test cases
+- `Screepcaps.pdf` - screencaps of all test cases
 
 ## Run locally
    python -m venv .venv
